@@ -1,0 +1,32 @@
+# R session
+.RData
+.Rhistory
+.Rproj.user/
+.Ruserdata
+*.Rproj
+.Rapp.history
+
+# Yedek / gecici
+*.yedek_eski
+*.before_*
+*.bak
+*.swp
+*~
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Shiny / rsconnect deploy
+rsconnect/
+
+# Kullanici-spesifik R paket kuyumu (proje paketleri renv ile yonetilmiyor)
+renv/library/
+renv/staging/
+
+# Olasi cikti rezervasyonu (rapor PDF/HTML buyuk olursa)
+outputs/*.html_files/
